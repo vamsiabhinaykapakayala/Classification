@@ -1,0 +1,7 @@
+text,label
+"I love this product, it works great!",positive
+"Absolutely fantastic, exceeded expectations!",positive
+"Terrible experience. Will not buy again.",negative
+"Bad quality, broke after one use.",negative
+"Decent, does the job for the price.",neutral
+"It's okay, nothing special but not bad either.",neutral
